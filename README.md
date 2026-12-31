@@ -138,3 +138,11 @@ cd lfy-metabase
 - **打包文件许可证**：本仓库中的 TOS 7 打包配置、构建脚本、原创图标与说明文档（`src/`、`build.sh`、`README.md`）采用 **MIT License** 发布，详见 [LICENSE](./LICENSE)。
 - **上游软件许可证**：上游开源版 **Metabase**（<https://github.com/metabase/metabase>，`Copyright © 2026 Metabase, Inc.`）采用 **GNU Affero General Public License v3.0 (AGPL-3.0)** 及上游 **GPLv3 Section 7 Additional Permissions** 开源；上游 `LICENSE.txt` 授权范围说明与完整未删节的 `LICENSE-AGPL.txt` 全文均附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方开源镜像 `metabase/metabase:v0.66.4.3`（对应上游 AGPL-3.0 二进制分发路径，非商业版 `metabase-enterprise`），未修改或重新编译任何上游 Metabase 源码或二进制文件；对应上游源码可在 <https://github.com/metabase/metabase>（tag `v0.66.4.3`）获取。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-metabase-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: Metabase connects only to databases you configure, sending the queries you run. Anonymous tracking and update checks are disabled in this package.
