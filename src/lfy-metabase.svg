@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original community package icon for lfy-metabase (TerraMaster TOS 7).
+  Geometric BI analytics bar chart and rising trend line emblem with community container badge.
+  Independent original artwork; not affiliated with Metabase, Inc.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Metabase Community Package">
+  <circle cx="240" cy="240" r="186" fill="#0C1938" stroke="#38BDF8" stroke-width="20"/>
+  <rect x="118" y="128" width="244" height="218" rx="24" fill="#172554" stroke="#7DD3FC" stroke-width="12"/>
+  <line x1="146" y1="304" x2="334" y2="304" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+  <rect x="160" y="252" width="32" height="46" rx="6" fill="#38BDF8"/>
+  <rect x="206" y="218" width="32" height="80" rx="6" fill="#60A5FA"/>
+  <rect x="252" y="186" width="32" height="112" rx="6" fill="#818CF8"/>
+  <rect x="298" y="156" width="24" height="142" rx="6" fill="#A5B4FC"/>
+  <path d="M166 226 L220 192 L266 168 L314 146" fill="none" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="314" cy="146" r="10" fill="#F0F9FF"/>
+  <g transform="translate(392 392)">
+    <circle cx="0" cy="0" r="68" fill="#0284C7" stroke="#F0F9FF" stroke-width="10"/>
+    <path d="M0 -34 L30 -17 L0 0 L-30 -17 Z" fill="#E0F2FE"/>
+    <path d="M-30 -17 L0 0 L0 34 L-30 17 Z" fill="#7DD3FC"/>
+    <path d="M30 -17 L0 0 L0 34 L30 17 Z" fill="#38BDF8"/>
+  </g>
+</svg>
